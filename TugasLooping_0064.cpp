@@ -108,4 +108,10 @@ int main() {
             case 2:
                 mintaInputAngka();
                 if (cin.fail()) { 
-  
+                    tanganiErrorInput(); 
+                    break; 
+                } 
+                // Aman dari input huruf
+                cetakHasilFibonacci();
+                break;
+    
