@@ -72,3 +72,9 @@ void cetakHasilFibonacci() {
         ? " TERMASUK dalam deret Fibonacci.\n" 
         : " TIDAK TERMASUK deret Fibonacci.\n");
 }
+
+// Prosedur khusus untuk menangani jika user memasukkan huruf, bukan angka
+void tanganiErrorInput() {
+    cin.clear(); // Menghapus bendera error pada cin
+    cin.ignore(numeric_limits<streamsize>::max(), '\n'); // Membuang input huruf yang nyangkut
+    cout << "\n [!] PERINGATAN: Input tidak valid. Harap masukkan ANGKA.\n";
