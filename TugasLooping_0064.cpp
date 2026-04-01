@@ -114,4 +114,9 @@ int main() {
                 // Aman dari input huruf
                 cetakHasilFibonacci();
                 break;
-    
+                
+            case 3:
+                cout << "\n Menutup Program Pengecekan. Terima kasih!\n";
+                break;
+                
+            default:
