@@ -120,3 +120,9 @@ int main() {
                 break;
                 
             default:
+                cout << "\n [!] PERINGATAN: Pilihan menu tidak tersedia.\n";
+                break;
+        }
+    }
+    return 0;
+}
