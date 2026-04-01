@@ -19,4 +19,10 @@ bool isBilanganPrima(int n) {
     // Mengecek pembagi menggunakan while loop
     while (pembagi * pembagi <= n) {
         if (n % pembagi == 0) return false;
- 
+        pembagi++;
+    }
+    return true;
+}
+
+bool isDeretFibonacci(int n) {
+    if (n < 0) return false; // Deret Fibonacci tidak memiliki angka negatif
