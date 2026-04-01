@@ -90,4 +90,10 @@ int main() {
         
         // Pengecekan keamanan: Jika input gagal (karena user mengetik huruf)
         if (cin.fail()) {
- 
+            tanganiErrorInput();
+            continue; // Langsung ulangi loop dari awal
+        }
+
+        switch (pilihanMenu) {
+            case 1:
+    
