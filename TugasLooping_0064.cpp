@@ -33,4 +33,10 @@ bool isDeretFibonacci(int n) {
     // Mengecek deret menggunakan while loop
     while (angkaKiri <= n) {
         if (angkaKiri == n) return true;
- 
+        
+        // Proses geser dan jumlahkan
+        int angkaSelanjutnya = angkaKiri + angkaKanan;
+        angkaKiri = angkaKanan;
+        angkaKanan = angkaSelanjutnya;
+    }
+    return false;
