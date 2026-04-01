@@ -66,3 +66,9 @@ void cetakHasilPrima() {
         ? " adalah BILANGAN PRIMA.\n" 
         : " BUKAN bilangan prima.\n");
 }
+
+void cetakHasilFibonacci() {
+    cout << " -> HASIL: " << targetAngka << (isDeretFibonacci(targetAngka) 
+        ? " TERMASUK dalam deret Fibonacci.\n" 
+        : " TIDAK TERMASUK deret Fibonacci.\n");
+}
