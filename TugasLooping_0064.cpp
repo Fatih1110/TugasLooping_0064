@@ -84,4 +84,10 @@ void tanganiErrorInput() {
 // 4. FUNGSI UTAMA (Main Controller)
 // =================================================================
 int main() {
+    while (pilihanMenu != 3) {
+        tampilkanMenuUtama();
+        cin >> pilihanMenu;
+        
+        // Pengecekan keamanan: Jika input gagal (karena user mengetik huruf)
+        if (cin.fail()) {
  
