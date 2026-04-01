@@ -47,4 +47,10 @@ bool isDeretFibonacci(int n) {
 // =================================================================
 void tampilkanMenuUtama() {
     cout << "\n=========================================\n";
- 
+    cout << "        ALGORITMA CEK BILANGAN           \n";
+    cout << "=========================================\n";
+    cout << " [1] Cek Bilangan Prima\n";
+    cout << " [2] Cek Deret Fibonacci\n";
+    cout << " [3] Keluar Aplikasi\n";
+    cout << "-----------------------------------------\n";
+    cout << " Masukkan pilihan Anda (1/2/3): ";
