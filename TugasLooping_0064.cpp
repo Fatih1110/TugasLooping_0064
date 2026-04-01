@@ -96,4 +96,10 @@ int main() {
 
         switch (pilihanMenu) {
             case 1:
-    
+                mintaInputAngka();
+                if (cin.fail()) { 
+                    tanganiErrorInput(); 
+                    break; 
+                } 
+                // Aman dari input huruf
+ 
