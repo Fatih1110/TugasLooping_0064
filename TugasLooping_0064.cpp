@@ -60,3 +60,9 @@ void mintaInputAngka() {
     cout << "\n Masukkan angka yang ingin diperiksa: ";
     cin >> targetAngka;
 }
+
+void cetakHasilPrima() {
+    cout << " -> HASIL: " << targetAngka << (isBilanganPrima(targetAngka) 
+        ? " adalah BILANGAN PRIMA.\n" 
+        : " BUKAN bilangan prima.\n");
+}
