@@ -54,3 +54,9 @@ void tampilkanMenuUtama() {
     cout << " [3] Keluar Aplikasi\n";
     cout << "-----------------------------------------\n";
     cout << " Masukkan pilihan Anda (1/2/3): ";
+}
+
+void mintaInputAngka() {
+    cout << "\n Masukkan angka yang ingin diperiksa: ";
+    cin >> targetAngka;
+}
