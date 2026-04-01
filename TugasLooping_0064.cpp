@@ -40,3 +40,11 @@ bool isDeretFibonacci(int n) {
         angkaKanan = angkaSelanjutnya;
     }
     return false;
+}
+
+// =================================================================
+// 3. PROSEDUR ANTARMUKA (Input, Output, & Menu)
+// =================================================================
+void tampilkanMenuUtama() {
+    cout << "\n=========================================\n";
+ 
