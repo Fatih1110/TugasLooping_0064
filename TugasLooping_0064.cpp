@@ -102,4 +102,10 @@ int main() {
                     break; 
                 } 
                 // Aman dari input huruf
- 
+                cetakHasilPrima();
+                break;
+                
+            case 2:
+                mintaInputAngka();
+                if (cin.fail()) { 
+  
