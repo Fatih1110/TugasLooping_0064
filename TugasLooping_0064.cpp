@@ -78,3 +78,10 @@ void tanganiErrorInput() {
     cin.clear(); // Menghapus bendera error pada cin
     cin.ignore(numeric_limits<streamsize>::max(), '\n'); // Membuang input huruf yang nyangkut
     cout << "\n [!] PERINGATAN: Input tidak valid. Harap masukkan ANGKA.\n";
+}
+
+// =================================================================
+// 4. FUNGSI UTAMA (Main Controller)
+// =================================================================
+int main() {
+ 
