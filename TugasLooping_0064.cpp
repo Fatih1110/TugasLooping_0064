@@ -26,3 +26,11 @@ bool isBilanganPrima(int n) {
 
 bool isDeretFibonacci(int n) {
     if (n < 0) return false; // Deret Fibonacci tidak memiliki angka negatif
+    
+    int angkaKiri = 0;
+    int angkaKanan = 1;
+    
+    // Mengecek deret menggunakan while loop
+    while (angkaKiri <= n) {
+        if (angkaKiri == n) return true;
+ 
