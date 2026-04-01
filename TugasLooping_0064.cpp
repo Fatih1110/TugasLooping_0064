@@ -12,3 +12,11 @@ int pilihanMenu = -1;
 // =================================================================
 // 2. FUNGSI LOGIKA MATEMATIKA (Mengembalikan True/False)
 // =================================================================
+bool isBilanganPrima(int n) {
+    if (n < 2) return false; // 0, 1, dan negatif bukan prima
+    
+    int pembagi = 2;
+    // Mengecek pembagi menggunakan while loop
+    while (pembagi * pembagi <= n) {
+        if (n % pembagi == 0) return false;
+ 
